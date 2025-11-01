@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Taskin Faruk Kazi</title>
+    <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        /* ---------- Header Section ---------- */
+        .header {
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #1976d2, #2196f3);
+            color: #fff;
+            padding: 30px;
+        }
+
+        .profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-right: 25px;
+        }
+
+        .header-content h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .header-content p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* ---------- Section Titles ---------- */
+        h3 {
+            color: #1976d2;
+            margin-top: 25px;
+            border-bottom: 2px solid #1976d2;
+            padding-bottom: 5px;
+        }
+
+        /* ---------- Content Layout ---------- */
+        .section {
+            padding: 25px 35px;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+
+        /* ---------- Education Table ---------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #1976d2;
+            color: #fff;
+        }
+
+        /* ---------- Skills Grid ---------- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill {
+            background: #e3f2fd;
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 500;
+            color: #0d47a1;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #bbdefb;
+            transform: scale(1.05);
+        }
+
+        /* ---------- Footer ---------- */
+        .footer {
+            text-align: center;
+            background: #1976d2;
+            color: #fff;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 700px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-pic {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <div class="header">
+            <img src="./WhatsApp Image 2025-11-01 at 10.09.54 PM.jpeg" alt="Profile Photo" class="profile-pic">
+            <div class="header-content">
+                <h1>Taskin Faruk Kazi</h1>
+                <p><b>Mobile:</b> 9921784462 | <b>Email:</b> taskin883@gmail.com</p>
+                <p><b>Location:</b> Nagpur, Maharashtra, India</p>
+            </div>
+        </div>
+
+        <!-- CAREER OBJECTIVE -->
+        <div class="section">
+            <h3>Career Objective</h3>
+            <p><em>To build a successful career in the business and management field where I can utilize my knowledge, 
+            creativity, and communication skills to contribute effectively and grow personally and professionally.</em></p>
+        </div>
+
+        <!-- ABOUT ME -->
+        <div class="section">
+            <h3>About Me</h3>
+            <p>I am a hardworking, ambitious, and self-motivated individual with a keen interest in <b>business, marketing, and leadership.</b>
+               I believe in teamwork, adaptability, and continuous learning to achieve long-term success.</p>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="section">
+            <h3>Educational Qualification</h3>
+            <table>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institute / Board</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>BBA (3rd Year)</td>
+                    <td>Sant Gadge baba , Amravati University</td>
+                    <td>Pursuing</td>
+                </tr>
+                <tr>
+                    <td>12th Arts</td>
+                    <td>State Board</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>10th</td>
+                    <td>State Board</td>
+                    <td>Completed</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+            <h3>Skills</h3>
+            <div class="skills-grid">
+                <div class="skill">MS Word, Excel, PowerPoint</div>
+                <div class="skill">Internet & Email Handling</div>
+                <div class="skill">Typing (Medium Speed)</div>
+                <div class="skill">Communication Skills</div>
+                <div class="skill">Teamwork & Leadership</div>
+                <div class="skill">Time Management</div>
+                <div class="skill">Customer Handling</div>
+                <div class="skill">Marketing & Sales Knowledge</div>
+                <div class="skill">Basic Accounting</div>
+                <div class="skill">Creative Thinking</div>
+                <div class="skill">Decision Making</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Adaptability</div>
+                <div class="skill">Learning Attitude</div>
+            </div>
+        </div>
+
+        <!-- LANGUAGES -->
+        <div class="section">
+            <h3>Languages Known</h3>
+            <ul>
+                <li>Hindi – Fluent</li>
+                <li>Marathi – Fluent</li>
+                <li>English – Medium</li>
+            </ul>
+        </div>
+
+        <!-- HOBBIES -->
+        <div class="section">
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Playing Cricket</li>
+                <li>Business Discussions & Marketing Learning</li>
+                <li>Exploring New Ideas & Startups</li>
+                <li>Watching Motivational & Business Talks</li>
+            </ul>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            © 2025 Taskin Faruk Kazi | Designed by Saim Kazi
+        </div>
+    </div>
+</body>
+</html>
